@@ -3,8 +3,8 @@ import { MdLocalPhone } from "react-icons/md";
 
 export default function Sidebar() {
   return (
-   <aside
-  className="
+    <aside
+      className="
     w-full
     lg:w-[350px]
     relative
@@ -24,11 +24,11 @@ export default function Sidebar() {
     lg:overflow-y-auto
     scrollbar-hide
   "
->
+    >
       {/* PROFILE IMAGE */}
-     <img
-  src="/mr.zanganeh.jpeg"
-  className="
+      <img
+        src="/mr.zanganeh.jpeg"
+        className="
     w-32
     h-32
     md:w-40
@@ -40,14 +40,18 @@ export default function Sidebar() {
 
     mx-auto
   "
-/>
+      />
 
       {/* NAME */}
-<h1 className="text-2xl md:text-3xl font-bold text-gray-800 mt-6 text-center">        Moayad Zanganeh
+      <h1 className="text-2xl md:text-3xl font-bold text-gray-800 mt-6 text-center">
+        {" "}
+        Moayad Zanganeh
       </h1>
 
       {/* TITLE */}
-      <p className="text-sm md:text-base text-center text-gray-500 mt-2">Front-End Developer</p>
+      <p className="text-sm md:text-base text-center text-gray-500 mt-2">
+        Front-End Developer
+      </p>
 
       {/* ABOUT TEXT */}
       <p className="text-sm text-gray-600 mt-6 leading-6">
@@ -65,48 +69,46 @@ export default function Sidebar() {
         </h2>
 
         <div className="flex flex-col gap-2 my-2">
+          {/* EMAIL */}
+          <a
+            href="mailto:moayadzangane@gmail.com"
+            className="text-[#2a2a52] card flex items-center gap-3 p-2 rounded-md transition-all cursor-pointer"
+          >
+            <FaEnvelope />
+            <span>moayadzangane@gmail.com</span>
+          </a>
 
-  {/* EMAIL */}
-  <a
-    href="mailto:moayadzangane@gmail.com"
-    className="card flex items-center gap-3 p-2 rounded-md transition-all cursor-pointer"
-  >
-    <FaEnvelope className="text-[#2a2a52]" />
-    <span>moayadzangane@gmail.com</span>
-  </a>
+          {/* PHONE */}
+          <a
+            href="tel:+989927419963"
+            className="text-[#2a2a52] card flex items-center gap-3 p-2 rounded-md transition-all cursor-pointer"
+          >
+            <MdLocalPhone />
+            <span>09927419963</span>
+          </a>
 
-  {/* PHONE */}
-  <a
-    href="tel:+989927419963"
-    className="card flex items-center gap-3 p-2 rounded-md transition-all cursor-pointer"
-  >
-    <MdLocalPhone className="text-[#2a2a52]" />
-    <span>09927419963</span>
-  </a>
+          {/* LINKEDIN */}
+          <a
+            href="https://www.linkedin.com/in/moayed-zanganeh-6901a9209/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#2a2a52] card flex items-center gap-3 p-2 rounded-md transition-all cursor-pointer"
+          >
+            <FaLinkedin />
+            <span>linkedin.com/in/moayed-zanganeh</span>
+          </a>
 
-  {/* LINKEDIN */}
-  <a
-    href="https://www.linkedin.com/in/moayed-zanganeh-6901a9209/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="card flex items-center gap-3 p-2 rounded-md transition-all cursor-pointer"
-  >
-    <FaLinkedin className="text-[#2a2a52]" />
-    <span>linkedin.com/in/moayed-zanganeh</span>
-  </a>
-
-  {/* GITHUB */}
-  <a
-    href="https://github.com/moayad-zanganeh"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="card flex items-center gap-3 p-2 rounded-md transition-all cursor-pointer"
-  >
-    <FaGithub className="text-[#2a2a52]" />
-    <span>github.com/moayad-zanganeh</span>
-  </a>
-
-</div>
+          {/* GITHUB */}
+          <a
+            href="https://github.com/moayad-zanganeh"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#2a2a52] card flex items-center gap-3 p-2 rounded-md transition-all cursor-pointer"
+          >
+            <FaGithub />
+            <span>github.com/moayad-zanganeh</span>
+          </a>
+        </div>
       </div>
 
       {/* EDUCATION */}
