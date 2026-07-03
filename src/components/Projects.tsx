@@ -3,7 +3,14 @@ import gsap from "gsap";
 import Section from "./Section";
 import { FiArrowUpRight } from "react-icons/fi";
 
-const newProjects = [
+// تعریف ساختار تایپ‌اسکریپت برای پروژه‌ها
+interface Project {
+  title: string;
+  link: string;
+  description: React.ReactNode;
+}
+
+const newProjects: Project[] = [
   {
     title: "familapro.com",
     link: "https://familapro.com",
@@ -111,8 +118,10 @@ const newProjects = [
 ];
 
 export default function Projects() {
-  const [selectedProject, setSelectedProject] = useState(newProjects[0]);
-  const detailsRef = useRef(null);
+  const [selectedProject, setSelectedProject] = useState<Project>(
+    newProjects[0],
+  );
+  const detailsRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (selectedProject && detailsRef.current) {
@@ -124,7 +133,8 @@ export default function Projects() {
     }
   }, []);
 
-  const handleProjectClick = (project) => {
+  // اضافه شدن تایپ واقغی به پارامتر ورودی برای حل ارور تداخل کامپایل نکست
+  const handleProjectClick = (project: Project) => {
     setSelectedProject(project);
 
     gsap.fromTo(
