@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { SetStateAction, useState } from "react";
 import { AnimatePresence } from "framer-motion";
 import MindMapHero from "@/components/MindMapHero";
 import SkillsView from "@/components/SkillsView";
@@ -13,7 +13,11 @@ export default function Home() {
 
   return (
     <main className="bg-[#090a0f] min-h-screen text-white overflow-hidden">
-      <MindMapHero onSelectSection={(id) => setActiveSection(id)} />
+      <MindMapHero
+        onSelectSection={(id: SetStateAction<string | null>) =>
+          setActiveSection(id)
+        }
+      />
 
       <AnimatePresence>
         {activeSection === "skills" && (
