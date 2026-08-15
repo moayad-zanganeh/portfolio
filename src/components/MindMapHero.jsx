@@ -23,18 +23,17 @@ export default function MindMapHero({ onSelectSection }) {
   const [hoveredNode, setHoveredNode] = useState(null);
   const [radius, setRadius] = useState(230);
 
-  // 🔴 محاسبه شعاع متناسب با اندازه صفحه نمایش (Responsive Radius)
   useEffect(() => {
     const updateRadius = () => {
       const width = window.innerWidth;
       if (width < 480) {
-        setRadius(145); // برای موبایل‌های کوچک
+        setRadius(145);
       } else if (width < 640) {
-        setRadius(175); // برای موبایل‌های بزرگتر
+        setRadius(175);
       } else if (width < 1024) {
-        setRadius(200); // برای تبلت
+        setRadius(200);
       } else {
-        setRadius(240); // برای دسکتاپ
+        setRadius(240);
       }
     };
 
@@ -45,13 +44,11 @@ export default function MindMapHero({ onSelectSection }) {
 
   return (
     <div className="relative flex min-h-screen w-full items-center justify-center overflow-hidden bg-[#090a0f] text-white">
-      {/* پس‌زمینه نئونی */}
       <div className="radial-blur absolute inset-0 pointer-events-none opacity-40">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[500px] h-[300px] sm:h-[500px] bg-purple-600/30 rounded-full blur-[100px] sm:blur-[140px]" />
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[200px] sm:w-[300px] h-[200px] sm:h-[300px] bg-cyan-500/20 rounded-full blur-[80px] sm:blur-[100px]" />
       </div>
 
-      {/* بوم SVG برای رسم خطوط متصل‌کننده */}
       <svg className="absolute inset-0 w-full h-full pointer-events-none z-10">
         <defs>
           <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -103,7 +100,6 @@ export default function MindMapHero({ onSelectSection }) {
         </AnimatePresence>
       </svg>
 
-      {/* دکمه دایره‌ای مرکزی */}
       <motion.div
         className="relative z-20 cursor-pointer flex flex-col items-center"
         style={{ willChange: "transform" }}
@@ -141,7 +137,6 @@ export default function MindMapHero({ onSelectSection }) {
         </p>
       </motion.div>
 
-      {/* منوهای ۵ گانه دایره‌ای */}
       <AnimatePresence>
         {isOpen &&
           MENU_ITEMS.map((item, index) => {

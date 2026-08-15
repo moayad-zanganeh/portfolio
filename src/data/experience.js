@@ -6,7 +6,7 @@ export const WORK_EXPERIENCE_DATA = [
     type: "Full-time · On-site",
     duration: "Dec 2025 - Present",
     location: "Tehran Province, Iran",
-    siteUrl: "https://gsafe.ir/", // 👈 لینک اضافه شد
+    siteUrl: "https://gsafe.ir/",
     techs: [
       "React.js",
       "Next.js",
@@ -32,7 +32,7 @@ export const WORK_EXPERIENCE_DATA = [
     type: "Full-time · On-site",
     duration: "Dec 2024 - Oct 2025",
     location: "Tehran, Iran",
-    siteUrl: "https://rayadars.com/", // 👈 لینک اضافه شد
+    siteUrl: "https://rayadars.com/",
     techs: ["HTML", "CSS", "JavaScript", "React.js", "Next.js", "Figma"],
     description: [
       "Specialized in designing and developing modern, responsive, and user-friendly websites.",
@@ -48,7 +48,7 @@ export const WORK_EXPERIENCE_DATA = [
     type: "Full-time · On-site",
     duration: "Apr 2024 - May 2025",
     location: "Tehran Province, Iran",
-    siteUrl: "https://samtehran.com/", // 👈 لینک اضافه شد
+    siteUrl: "https://samtehran.com/",
     techs: ["WordPress", "PHP", "CSS3"],
     description: [
       "Developed and customized WordPress themes and plugin solutions for commercial clients.",
@@ -61,7 +61,7 @@ export const WORK_EXPERIENCE_DATA = [
     type: "Full-time · On-site",
     duration: "Dec 2023 - Apr 2024",
     location: "Tehran Province, Iran",
-    siteUrl: null, // بدون لینک
+    siteUrl: null,
     techs: ["IT Support", "Network Admin"],
     description: [
       "Managed IT infrastructure, resolved technical issues, and maintained system readiness.",
@@ -74,7 +74,7 @@ export const WORK_EXPERIENCE_DATA = [
     type: "Internship",
     duration: "Oct 2022 - Dec 2022",
     location: "Tehran Province, Iran",
-    siteUrl: "https://morbit.trade/", // 👈 لینک اضافه شد
+    siteUrl: "https://morbit.trade/",
     techs: ["HTML5", "CSS3", "JavaScript"],
     description: [
       "Gained practical experience in modern frontend development workflows and interface components.",
@@ -87,7 +87,7 @@ export const WORK_EXPERIENCE_DATA = [
     type: "Full-time · On-site",
     duration: "May 2020 - Nov 2020",
     location: "Tehran Province, Iran",
-    siteUrl: "https://alirezamehrabi.com/", // 👈 لینک اضافه شد
+    siteUrl: "https://alirezamehrabi.com/",
     techs: ["Digital Marketing", "Campaign Management"],
     description: [
       "Executed and monitored online advertising campaigns and digital promotion strategies.",
@@ -100,7 +100,7 @@ export const WORK_EXPERIENCE_DATA = [
     type: "Apprenticeship",
     duration: "Mar 2020 - May 2020",
     location: "Tehran Province, Iran",
-    siteUrl: null, // بدون لینک
+    siteUrl: null,
     techs: ["SEO", "Google Search Console", "Content Strategy"],
     description: [
       "Performed search engine optimization analysis, keyword research, and content optimization.",

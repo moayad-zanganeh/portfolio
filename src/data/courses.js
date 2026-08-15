@@ -7,7 +7,7 @@ export const COURSES_DATA = [
     academy: "Maktab Sharif",
     hours: "320 Hours",
     icon: LuCode,
-    color: "#06b6d4", // Cyan Glow
+    color: "#06b6d4",
     badge: "Bootcamp",
   },
   {
@@ -16,7 +16,7 @@ export const COURSES_DATA = [
     academy: "Cando",
     hours: "24 Hours",
     icon: LuNetwork,
-    color: "#a855f7", // Purple Glow
+    color: "#a855f7",
     badge: "Fundamental",
   },
   {
@@ -25,7 +25,7 @@ export const COURSES_DATA = [
     academy: "Abzar WP",
     hours: "Certification",
     icon: LuGlobe,
-    color: "#3b82f6", // Blue Glow
+    color: "#3b82f6",
     badge: "Certified",
   },
 ];

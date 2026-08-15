@@ -23,7 +23,6 @@ export default function ExperienceView({ onClose }) {
       exit={{ opacity: 0, scale: 0.95 }}
       className="fixed inset-0 z-50 flex flex-col bg-[#050608]/95 select-none overflow-hidden"
     >
-      {/* 🔴 هدر ثابت ریسپانسیو */}
       <header className="shrink-0 w-full flex items-center justify-between px-4 sm:px-8 md:px-12 py-4 sm:py-6 border-b border-white/5 bg-[#050608]/80 backdrop-blur-md z-50">
         <div className="flex items-center gap-2.5 sm:gap-3">
           <div className="p-2 sm:p-2.5 rounded-xl bg-purple-500/10 border border-purple-500/30 text-purple-400">
@@ -50,7 +49,6 @@ export default function ExperienceView({ onClose }) {
         </button>
       </header>
 
-      {/* 🟢 لیست شرکت‌ها */}
       <div className="grow w-full overflow-y-auto p-4 sm:p-8 md:p-12 scrollbar-none">
         <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
           {WORK_EXPERIENCE_DATA.map((exp, index) => (
@@ -99,7 +97,6 @@ export default function ExperienceView({ onClose }) {
         </div>
       </div>
 
-      {/* 🔵 مدال جزئیات شرکت */}
       <AnimatePresence>
         {selectedExp && (
           <motion.div
@@ -122,7 +119,6 @@ export default function ExperienceView({ onClose }) {
               >
                 <LuX className="w-4 h-4 sm:w-5 sm:h-5" />
               </button>
-
               <div className="mb-5 sm:mb-6 border-b border-white/10 pb-5 sm:pb-6 pr-8">
                 <span className="text-[10px] sm:text-xs font-semibold text-cyan-400 tracking-wider uppercase">
                   {selectedExp.role}
@@ -142,7 +138,6 @@ export default function ExperienceView({ onClose }) {
                   </div>
                 </div>
               </div>
-
               <div className="space-y-2.5 sm:space-y-3 mb-6 sm:mb-8">
                 <h5 className="text-xs sm:text-sm font-semibold text-gray-300 mb-2">
                   Responsibilities & Achievements:
@@ -159,7 +154,6 @@ export default function ExperienceView({ onClose }) {
                   </div>
                 ))}
               </div>
-
               <div className="mb-6 sm:mb-8">
                 <h5 className="text-xs sm:text-sm font-semibold text-gray-300 mb-2.5 sm:mb-3">
                   Technologies & Skills:
@@ -176,7 +170,6 @@ export default function ExperienceView({ onClose }) {
                 </div>
               </div>
 
-              {/* 🔗 دکمه ورود به سایت شرکت */}
               {selectedExp.siteUrl && (
                 <a
                   href={selectedExp.siteUrl}

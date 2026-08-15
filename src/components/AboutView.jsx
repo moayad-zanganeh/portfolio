@@ -16,7 +16,6 @@ import {
 } from "react-icons/lu";
 
 export default function AboutView({ onClose }) {
-  // اطلاعات تماس و شخصی
   const contactInfo = {
     name: "Moayad Zanganeh",
     title: "Front-End Developer",
@@ -38,7 +37,6 @@ export default function AboutView({ onClose }) {
       exit={{ opacity: 0, scale: 0.95 }}
       className="fixed inset-0 z-50 flex flex-col bg-[#050608]/95 select-none overflow-hidden"
     >
-      {/* 🔴 هدر ثابت ریسپانسیو */}
       <header className="shrink-0 w-full flex items-center justify-between px-4 sm:px-8 md:px-12 py-4 sm:py-6 border-b border-white/5 bg-[#050608]/80 backdrop-blur-md z-50">
         <div className="flex items-center gap-2.5 sm:gap-3">
           <div className="p-2 sm:p-2.5 rounded-xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400">
@@ -65,17 +63,14 @@ export default function AboutView({ onClose }) {
         </button>
       </header>
 
-      {/* 🟢 محتوای اصلی (قابل اسکرول) */}
       <div className="grow w-full overflow-y-auto p-4 sm:p-6 md:p-12 scrollbar-none">
         <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-start">
-          {/* ستون سمت چپ: کارت عکس و اطلاعات تماس */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.4 }}
             className="md:col-span-5 flex flex-col gap-4 sm:gap-6"
           >
-            {/* کارت عکس پروفایل */}
             <div className="relative p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#0d0e17] border border-white/10 text-center flex flex-col items-center">
               <div className="relative w-28 h-28 sm:w-36 sm:h-36 rounded-2xl overflow-hidden border-2 border-cyan-500/30 shadow-[0_0_30px_rgba(6,182,212,0.2)] mb-3 sm:mb-4">
                 <Image
@@ -94,7 +89,6 @@ export default function AboutView({ onClose }) {
               </p>
             </div>
 
-            {/* اطلاعات تماس (Contact Info) */}
             <div className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#0d0e17] border border-white/10 space-y-4">
               <h4 className="text-xs sm:text-sm font-bold text-white border-b border-white/10 pb-3 uppercase tracking-wider">
                 Contact Info
@@ -160,7 +154,6 @@ export default function AboutView({ onClose }) {
                 </div>
               </div>
 
-              {/* شبکه‌های اجتماعی */}
               <div className="pt-2 border-t border-white/10 flex flex-col sm:flex-row gap-2.5 sm:gap-3">
                 <a
                   href={contactInfo.linkedin}
@@ -184,14 +177,12 @@ export default function AboutView({ onClose }) {
             </div>
           </motion.div>
 
-          {/* ستون سمت راست: توضیحات، تحصیلات و مهارت‌های نرم */}
           <motion.div
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.4, delay: 0.1 }}
             className="md:col-span-7 flex flex-col gap-4 sm:gap-6"
           >
-            {/* بیوگرافی و توضیحات */}
             <div className="p-5 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl bg-[#0d0e17] border border-white/10 space-y-3 sm:space-y-4">
               <h3 className="text-lg sm:text-xl font-bold text-white flex items-center gap-2">
                 <span>Passionate Front-End Developer</span>
@@ -213,7 +204,6 @@ export default function AboutView({ onClose }) {
               </p>
             </div>
 
-            {/* تحصیلات (Education) */}
             <div className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#0d0e17] border border-white/10 space-y-3 sm:space-y-4">
               <h4 className="text-xs sm:text-sm font-bold text-white border-b border-white/10 pb-3 uppercase tracking-wider flex items-center gap-2">
                 <LuGraduationCap className="w-4 h-4 text-purple-400" />
@@ -230,7 +220,6 @@ export default function AboutView({ onClose }) {
               </div>
             </div>
 
-            {/* مهارت‌های نرم (Soft Skills) */}
             <div className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#0d0e17] border border-white/10 space-y-3 sm:space-y-4">
               <h4 className="text-xs sm:text-sm font-bold text-white border-b border-white/10 pb-3 uppercase tracking-wider">
                 Soft Skills

@@ -12,7 +12,6 @@ export default function CoursesView({ onClose }) {
       exit={{ opacity: 0, scale: 0.95 }}
       className="fixed inset-0 z-50 flex flex-col bg-[#050608]/95 select-none overflow-hidden"
     >
-      {/* 🔴 هدر ثابت ریسپانسیو */}
       <header className="shrink-0 w-full flex items-center justify-between px-4 sm:px-8 md:px-12 py-4 sm:py-6 border-b border-white/5 bg-[#050608]/80 backdrop-blur-md z-50">
         <div className="flex items-center gap-2.5 sm:gap-3">
           <div className="p-2 sm:p-2.5 rounded-xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400">
@@ -39,7 +38,6 @@ export default function CoursesView({ onClose }) {
         </button>
       </header>
 
-      {/* 🟢 لیست کارت‌های دوره‌ها (با قابلیت اسکرول در موبایل) */}
       <div className="grow w-full overflow-y-auto p-4 sm:p-8 md:p-12 scrollbar-none">
         <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
           {COURSES_DATA.map((course, index) => {
@@ -54,14 +52,12 @@ export default function CoursesView({ onClose }) {
                 whileHover={{ y: -6 }}
                 className="group relative p-5 sm:p-7 md:p-8 rounded-2xl sm:rounded-3xl bg-[#0d0e17] border border-white/10 hover:border-cyan-400/50 backdrop-blur-xl shadow-[0_10px_30px_rgba(0,0,0,0.5)] transition-all duration-500 flex flex-col justify-between overflow-hidden"
               >
-                {/* Glow Backdrop Effect */}
                 <div
                   className="absolute -right-10 -bottom-10 w-32 h-32 rounded-full opacity-0 group-hover:opacity-20 transition-opacity duration-500 blur-2xl pointer-events-none"
                   style={{ backgroundColor: course.color }}
                 />
 
                 <div>
-                  {/* آیکون دوره و برچسب */}
                   <div className="flex items-center justify-between mb-4 sm:mb-6">
                     <div
                       className="w-11 h-11 sm:w-14 sm:h-14 rounded-xl sm:rounded-2xl flex items-center justify-center text-xl sm:text-2xl border transition-all duration-300 group-hover:scale-110"
@@ -87,19 +83,16 @@ export default function CoursesView({ onClose }) {
                     </span>
                   </div>
 
-                  {/* عنوان دوره */}
                   <h4 className="text-lg sm:text-2xl font-black text-white group-hover:text-cyan-400 transition-colors">
                     {course.title}
                   </h4>
 
-                  {/* آکادمی */}
                   <div className="flex items-center gap-2 text-xs sm:text-sm text-gray-300 mt-2.5 sm:mt-4">
                     <LuBuilding2 className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-cyan-400 shrink-0" />
                     <span className="font-semibold">{course.academy}</span>
                   </div>
                 </div>
 
-                {/* مدت زمان / گواهی */}
                 <div className="mt-6 sm:mt-8 pt-3 sm:pt-4 border-t border-white/5 flex items-center justify-between text-[11px] sm:text-xs text-gray-400">
                   <span className="text-gray-500 font-medium">
                     Duration / Status:
