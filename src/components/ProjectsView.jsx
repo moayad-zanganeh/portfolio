@@ -7,7 +7,6 @@ import {
   LuX,
   LuBriefcase,
   LuExternalLink,
-  LuChevronRight,
   LuGlobe,
   LuLoader,
 } from "react-icons/lu";
@@ -16,7 +15,6 @@ export default function ProjectsView({ onClose }) {
   const [hoveredCompany, setHoveredCompany] = useState(null);
   const [iframeLoading, setIframeLoading] = useState(true);
 
-  // هاندر برای باز کردن لینک مستقیم هنگام کلیک
   const handleCardClick = (siteUrl) => {
     if (siteUrl) {
       window.open(siteUrl, "_blank", "noopener,noreferrer");
@@ -30,7 +28,6 @@ export default function ProjectsView({ onClose }) {
       exit={{ opacity: 0, scale: 0.95 }}
       className="fixed inset-0 z-50 flex flex-col bg-[#050608]/95 select-none overflow-hidden"
     >
-      {/* 🔴 هدر ثابت */}
       <header className="shrink-0 w-full flex items-center justify-between px-4 sm:px-8 md:px-12 py-4 sm:py-6 border-b border-white/5 bg-[#050608]/80 backdrop-blur-md z-50">
         <div className="flex items-center gap-2.5 sm:gap-3">
           <div className="p-2 sm:p-2.5 rounded-xl bg-purple-500/10 border border-purple-500/30 text-purple-400">
@@ -57,7 +54,6 @@ export default function ProjectsView({ onClose }) {
         </button>
       </header>
 
-      {/* 🟢 لیست پروژه ها */}
       <div className="grow w-full overflow-y-auto p-4 sm:p-8 md:p-12 scrollbar-none relative">
         <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 z-10 relative">
           {EXPERIENCES_DATA.map((exp, index) => (
@@ -112,7 +108,6 @@ export default function ProjectsView({ onClose }) {
           ))}
         </div>
 
-        {/* 🌐 پنجره پیش‌نمایش وب‌سایت در مرکز صفحه هنگام هاور */}
         <AnimatePresence>
           {hoveredCompany && hoveredCompany.siteUrl && (
             <motion.div
