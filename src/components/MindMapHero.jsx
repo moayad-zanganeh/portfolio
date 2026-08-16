@@ -124,7 +124,7 @@ export default function MindMapHero({ onSelectSection }) {
         <div className="relative group p-1 rounded-full bg-gradient-to-r from-purple-500 via-indigo-500 to-cyan-500 shadow-[0_0_40px_rgba(168,85,247,0.35)]">
           <div className="w-24 h-24 sm:w-32 sm:h-32 md:w-36 md:h-36 rounded-full overflow-hidden border-2 border-white/20 bg-black/80 flex items-center justify-center backdrop-blur-md">
             <img
-              src="/images/moayad-robot.jpg"
+              src="/images/moayad.jpg"
               alt="Profile"
               className="w-full h-full object-cover object-top transition-filter duration-300 group-hover:brightness-110"
             />
